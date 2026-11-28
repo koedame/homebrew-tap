@@ -77,6 +77,10 @@ To report a problem with a definition in this repository (a wrong download URL o
 
 Homebrew, macOS, and Linux are trademarks of their respective owners. This tap is not affiliated with or endorsed by them.
 
+## Contributing
+
+This repository does not accept outside contributions: pull requests are not reviewed or merged and may be closed without a reply. Bug reports and questions are welcome as [issues](https://github.com/koedame/homebrew-tap/issues), without any promise of an answer. See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
+
 ## License
 
 The MIT License in [LICENSE](LICENSE) applies to the formula and cask definition files in this repository.
