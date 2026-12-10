@@ -10,15 +10,15 @@
 # `caveats` block below tells them how to get past it.
 
 cask "chordsketch" do
-  version "0.9.1"
+  version "0.10.0"
 
   on_arm do
-    sha256 "82eb370a4721f1af13210035df2a124dacd5f68a023e5ec9c3b5f00d334e6dad"
+    sha256 "b42b2a7f59dd4a525c7a34e02efcb44988f3a9a8ca5689dc1e959b4840f39baa"
 
     url "https://github.com/koedame/chordsketch/releases/download/desktop-v#{version}/ChordSketch_#{version}_aarch64.dmg"
   end
   on_intel do
-    sha256 "f466669010289fa6f037152cd4a2f9e0a8d96fed02f415fd0019d58456b97e6a"
+    sha256 "2bf4b9e7a8772b72ad990049a6c0c1c5f0a8672ec651693fcc390696e8ed3871"
 
     url "https://github.com/koedame/chordsketch/releases/download/desktop-v#{version}/ChordSketch_#{version}_x64.dmg"
   end
