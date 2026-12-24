@@ -8,21 +8,21 @@ class Chordsketch < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/koedame/chordsketch/releases/download/v0.10.0/chordsketch-v0.10.0-aarch64-apple-darwin.tar.gz"
-      sha256 "099acc40d9452b73c807a49e8a57e8d51182a76870b106b933f0671af7484bd4"
+      url "https://github.com/koedame/chordsketch/releases/download/v0.11.0/chordsketch-v0.11.0-aarch64-apple-darwin.tar.gz"
+      sha256 "e0a3f1ab5a3750063d150aab0eebf15ad14f1d9690d7f0dbc8cc0de80ad44a04"
     else
-      url "https://github.com/koedame/chordsketch/releases/download/v0.10.0/chordsketch-v0.10.0-x86_64-apple-darwin.tar.gz"
-      sha256 "4273bc50e75fc81d9729ed8b82f1e027f1d9f25b4b6154c8d8ddd99e38e550e3"
+      url "https://github.com/koedame/chordsketch/releases/download/v0.11.0/chordsketch-v0.11.0-x86_64-apple-darwin.tar.gz"
+      sha256 "560172fd4249a937c373b08e100e8cf4dbf501434833f09d4228e6aa08b0600c"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/koedame/chordsketch/releases/download/v0.10.0/chordsketch-v0.10.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5f03ded0d028bc6be1d09eb0840a15ec8fc848fe693b5cf44d998e5a4783fd73"
+      url "https://github.com/koedame/chordsketch/releases/download/v0.11.0/chordsketch-v0.11.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ab41bf05e0afb3d2c8f349fc586b25ccee146d9eeab769e1b999115d86a317c6"
     else
-      url "https://github.com/koedame/chordsketch/releases/download/v0.10.0/chordsketch-v0.10.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7c93fe9e3a7245d53f14be3c1ec3f844dd1977861b999ff8d2b385c3744607de"
+      url "https://github.com/koedame/chordsketch/releases/download/v0.11.0/chordsketch-v0.11.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "44954228b794e7f6f1a3599a3cc4a45e4a1ba10da5947f4639b6850654df0b0d"
     end
   end
 
