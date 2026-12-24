@@ -11,8 +11,8 @@
 class ChordsketchDesktop < Formula
   desc "ChordPro editor with live preview, transpose, and PDF export, built from source"
   homepage "https://github.com/koedame/chordsketch"
-  url "https://github.com/koedame/chordsketch/archive/refs/tags/desktop-v0.10.0.tar.gz"
-  sha256 "7a3879f810703fc37e0219a149c2b99741d6367ab149bbfac081317a053d2938"
+  url "https://github.com/koedame/chordsketch/archive/refs/tags/desktop-v0.11.0.tar.gz"
+  sha256 "effa81f059b9b79569e8b7308603581a0ab49892840e9a9df6e0b1420311ce4b"
   # The desktop app (`apps/desktop`) is AGPL-3.0-only. The `install` block below
   # also builds `packages/npm`, which embeds the Bravura SMuFL outlines
   # (OFL-1.1) alongside the MIT-licensed Rust and JS source.
