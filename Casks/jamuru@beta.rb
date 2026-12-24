@@ -17,17 +17,17 @@
 # name rather than building it from the cask version.
 
 cask "jamuru@beta" do
-  version "0.1.0-beta.315"
+  version "0.1.0-beta.316"
 
   on_arm do
-    sha256 "30bd281c2c75e5e870d851e528ed13d493d7fb8bb22a68c3e9c705ae69b0dac8"
+    sha256 "220051e35f3091ffa4b008a0ead9646e58b8e871bbe498e3851ae75636e5387e"
 
-    url "https://github.com/koedame/jamuru-client/releases/download/v#{version}/jamuru_0.1.0-315_aarch64.dmg"
+    url "https://github.com/koedame/jamuru-client/releases/download/v#{version}/jamuru_0.1.0-316_aarch64.dmg"
   end
   on_intel do
-    sha256 "cb1351db0f0b0a8ebb06c2d4ae42470434658128b96c52425746b71841f80830"
+    sha256 "14d75a468589ab0be998596c4a50bcaa915c00ecd3cfddce181e48a475a5dee5"
 
-    url "https://github.com/koedame/jamuru-client/releases/download/v#{version}/jamuru_0.1.0-315_x64.dmg"
+    url "https://github.com/koedame/jamuru-client/releases/download/v#{version}/jamuru_0.1.0-316_x64.dmg"
   end
 
   name "jamuru"
